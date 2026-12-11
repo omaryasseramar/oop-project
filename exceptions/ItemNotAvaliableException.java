@@ -1,5 +1,5 @@
 //معناه ان العنصر غير متاح
-package Exception;
+package exceptions;
 
 public class ItemNotAvaliableException extends Exception {
 
