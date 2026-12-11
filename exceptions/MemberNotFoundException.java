@@ -1,5 +1,5 @@
 //معناه ان العضو غير موجود
-package Exception;
+package exceptions;
 public class MemberNotFoundException extends Exception
 {
     MemberNotFoundException(String message)
