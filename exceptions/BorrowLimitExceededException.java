@@ -1,5 +1,5 @@
 //يظهر لما العضو يحاول يستعير عدد عناصر اكبر من الحد المسموح له
-package Exception;
+package exceptions;
 public class BorrowLimitExceededException extends Exception
 {
 
